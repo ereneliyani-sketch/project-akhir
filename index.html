@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seoul Trip</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loginPage" class="container-login">
+        <div class="card">
+            <h2>seoulvibes.</h2>
+            <p class="subtitle">Masuk dulu yuk buat lihat rekomendasi.</p>
+            
+            <form id="loginForm">
+                <input type="email" id="email" placeholder="Email kamu" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Explore Korea</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="mainPage" class="container-main hide">
+        <nav class="navbar">
+            <h3>seoulvibes.</h3>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+
+        <main class="content">
+            <h1 id="welcomeUser">Annyeong!</h1>
+            <p class="subtitle">Rekomendasi tempat traveling estetik di Korea:</p>
+
+            <div class="grid">
+                <div class="grid-item">
+                    <img src="seoul.jpg" alt="seoul.jpg">
+                    <span class="tag tag-purple">City Perks</span>
+                    <h4>Seoul</h4>
+                    <p>Seoul adalah ibu kota Korea Selatan yang memadukan budaya tradisional dan modern. Kota ini menawarkan berbagai destinasi menarik, mulai dari istana bersejarah, pusat perbelanjaan, hingga kafe-kafe estetik yang populer di kalangan wisatawan. Seoul menjadi salah satu tujuan wisata favorit karena memiliki banyak lokasi yang sering muncul dalam drama Korea.</p>
+                </div>
+
+                <div class="grid-item">
+                    <img src="nami island.jpg" alt="nami island.jpg">
+                    <span class="tag tag-green">Nature</span>
+                    <h4>Nami Island</h4>
+                    <p>Nami Island merupakan pulau wisata yang terkenal dengan deretan pohon yang indah dan suasana yang tenang. Tempat ini menjadi populer setelah digunakan sebagai lokasi syuting drama Winter Sonata. Keindahan alamnya membuat Nami Island cocok untuk wisata keluarga maupun pencinta fotografi.</p>
+                </div>
+
+                <div class="grid-item">
+                    <img src="busan.jpg" alt="busan.jpg">
+                    <span class="tag tag-pink">Beach Vibes</span>
+                    <h4>Busan</h4>
+                    <p>Busan adalah kota pesisir terbesar di Korea Selatan yang terkenal dengan pantai, pemandangan laut, dan kuliner seafood. Selain memiliki suasana yang lebih santai dibanding Seoul, Busan juga menawarkan berbagai tempat wisata unik seperti desa budaya berwarna-warni dan pasar tradisional.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
